@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+   <meta charset="UTF-8">
+   <meta http-equiv="X-UA-Compatible" content="IE=edge">
+   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+   <title>商品詳細</title>
+</head>
+<body>
+   <h1>商品詳細</h1>
+   <table border="1">
+           <tr>
+               <th>商品名</th>
+               <td>{{ object.name }}</td>
+               <th>価格</th>
+               <td>{{ object.price }} 円</td>
+               <th>カテゴリ</th>
+               <td>{{ object.category }}</td>
+               <th>商品画像</th>
+               <td><img src="{{ object.img.url }}" style="width:100px; height:auto;"></td>
+               <th>商品詳細の説明</th>
+               <td>{{ object.text }}</td>
+           </tr>
+   </table>
+
+   <a href="{% url 'list' %}">戻る</a>
+</body>
+</html>
